@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.TiruvuruLEF" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="colorPrimary">#090d16</item>
+        <item name="colorPrimaryDark">#090d16</item>
+        <item name="colorAccent">#fbbf24</item>
+        <item name="android:statusBarColor">#090d16</item>
+    </style>
+</resources>
